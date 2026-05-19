@@ -1,3 +1,142 @@
 body{
-    background-color: #f3f3f3;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f2937;
+}
+
+.navbar{
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    padding: 18px 0;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.20);
+}
+
+.navbar-brand{
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero-card{
+    background: white;
+    border-radius: 25px;
+    padding: 45px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+    border-left: 8px solid #7c3aed;
+}
+
+.badge-grupo{
+    display: inline-block;
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    color: white;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+h1{
+    font-size: 48px;
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+.hero-card p{
+    font-size: 18px;
+    max-width: 700px;
+    color: #64748b;
+}
+
+.tabla-card{
+    border: none;
+    border-radius: 25px;
+    padding: 35px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+h2{
+    font-weight: 800;
+    color: #1e293b;
+}
+
+.table{
+    border-radius: 15px;
+    overflow: hidden;
+    background: white;
+}
+
+.table thead th{
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    color: white;
+    padding: 16px;
+    border: none;
+}
+
+.table td{
+    padding: 16px;
+    font-weight: 500;
+}
+
+.rol{
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.azul{
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.verde{
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.amarillo{
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.rosa{
+    background: #fce7f3;
+    color: #be185d;
+}
+
+.violeta{
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+footer{
+    background: linear-gradient(90deg, #111827, #1e1b4b);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 70px;
+}
+
+footer h5{
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+footer p,
+footer small{
+    color: #d1d5db;
+}
+
+@media(max-width: 768px){
+    h1{
+        font-size: 34px;
+    }
+
+    .hero-card,
+    .tabla-card{
+        padding: 25px;
+    }
 }
