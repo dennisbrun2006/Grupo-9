@@ -1,12 +1,12 @@
 function mostrarIntegrantes(){
 
     let integrantes = [
-        "Dennis",
-        "Roger",
-        "Bryan",
-        "Ana",
-        "Sofía",
-        "Félix"
+        "Dennis - Líder del equipo",
+        "Roger - Encargado del navbar",
+        "Bryan - Encargado de Bootstrap",
+        "Ana - Encargada de estilos CSS",
+        "Sofía - Encargada de JavaScript",
+        "Félix - Encargado del footer"
     ];
 
     let lista = document.getElementById("lista");
@@ -16,7 +16,9 @@ function mostrarIntegrantes(){
     integrantes.forEach(nombre => {
 
         lista.innerHTML += `
-            <li>${nombre}</li>
+            <li class="list-group-item">
+                ${nombre}
+            </li>
         `;
 
     });
